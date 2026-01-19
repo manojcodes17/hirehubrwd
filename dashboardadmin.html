@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Analytics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadAdminDashboard()">
+
+<header class="navbar">
+  <h3>Admin Dashboard</h3>
+  <button class="btn ghost" onclick="logout()">Logout</button>
+</header>
+
+<section class="section">
+  <div class="job-grid">
+    <div class="job-card">Jobs <p id="totalJobs">0</p></div>
+    <div class="job-card">Applications <p id="totalApplications">0</p></div>
+    <div class="job-card">Top Job <p id="topJob">—</p></div>
+    <div class="job-card">Highest Salary <p id="highestSalary">—</p></div>
+  </div>
+</section>
+
+<!-- JOB DEMAND CHART -->
+<section class="section">
+  <h2>🔥 Job Demand (Applications per Job)</h2>
+
+  <div class="chart">
+    <canvas id="jobChart"></canvas>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="job-grid">
+    <div class="job-card">Applied <p id="appliedCount">0</p></div>
+    <div class="job-card">Reviewed <p id="reviewedCount">0</p></div>
+    <div class="job-card">Accepted <p id="acceptedCount">0</p></div>
+    <div class="job-card">Rejected <p id="rejectedCount">0</p></div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

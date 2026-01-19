@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HireHUB – Recruitment Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Hire<span>HUB</span></div>
+  <nav>
+    <a href="loginseeker.html" class="btn ghost">Job Seeker</a>
+    <a href="loginrec.html" class="btn ghost">Recruiter</a>
+    <a href="login.html" class="btn ghost">Login</a>
+    <button class="btn ghost" onclick="openAdminLogin()">Admin</button>
+  </nav>
+</header>
+
+<section class="section hero">
+  <h1>Connecting Talent with <span>Opportunity</span></h1>
+  <p>Hire Smarter. Get Hired Faster.</p>
+</section>
+
+<section class="about-section">
+  <h2>About <span>HireHUB</span></h2>
+  <p class="about-text">
+    HireHUB is a smart recruitment platform connecting skilled talent
+    with hiring companies using intelligent workflows and analytics.
+  </p>
+  <ul class="about-features">
+    <li>✔ Job Search & Apply</li>
+    <li>✔ Recruiter Job Posting</li>
+    <li>✔ Application Tracking</li>
+    <li>✔ Resume Upload</li>
+    <li>✔ Admin Analytics</li>
+  </ul>
+</section>
+
+<footer class="section">
+  <p>© 2026 HireHUB</p>
+</footer>
+
+<!-- ADMIN LOGIN MODAL -->
+<div id="adminModal" class="modal hidden">
+  <div class="modal-box">
+    <h2>Admin Login</h2>
+    <input id="adminName" placeholder="Admin Name">
+    <input id="adminPassword" type="password" placeholder="Password">
+    <button class="btn primary" onclick="adminLogin()">Login</button>
+    <button class="btn ghost" onclick="closeAdminLogin()">Cancel</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

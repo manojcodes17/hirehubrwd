@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Recruiter Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadRecruiterDashboard()">
+
+<header class="navbar">
+  <h3>Recruiter Dashboard</h3>
+  <button class="btn ghost" onclick="logout()">Logout</button>
+</header>
+
+<section class="section">
+  <h2>Post Job</h2>
+  <input id="jobTitle" placeholder="Job Title">
+  <input id="jobSalary" placeholder="Salary (LPA)">
+  <button class="btn primary" onclick="postJob()">Post Job</button>
+
+  <h2>Applicants</h2>
+  <div id="applicantsList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
